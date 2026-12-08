@@ -1,3 +1,5 @@
+![Perceived corruption and subjective well-being in Egypt](perceived-corruption-subjective-wellbeing-egypt.png)
+
 # The Influence of Perceived Corruption on Subjective Well-Being in Egypt
 
 ## Project Overview
@@ -70,6 +72,7 @@ My contribution to the group project included:
 - [graduation_project_analysis.R](graduation_project_analysis.R) — R script containing data preparation and statistical analyses, including supplementary attempted analyses.
 - [The Influence of Perceived Corruption on Subjective Well-Being in Egypt.pdf](The%20Influence%20of%20Perceived%20Corruption%20on%20Subjective%20Well-Being%20in%20Egypt.pdf) — final graduation research report (PDF).
 - [DATA-SOURCE.md](DATA-SOURCE.md) — information about the original WVS data source.
+- [perceived-corruption-subjective-wellbeing-egypt.png](perceived-corruption-subjective-wellbeing-egypt.png) — the banner image at the top of this page.
 
 ---
 This repository documents an academic group project. The final report and R script should be read together, noting that not every analysis implemented in the script was retained in the final report.
